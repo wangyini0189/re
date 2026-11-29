@@ -1,0 +1,8 @@
+# 抓包原始数据（含登录凭证，禁止上传）
+*.jsonl
+captured/
+temp/
+
+# 临时文件
+*.log
+*.exe
