@@ -8,6 +8,7 @@
 |------|------|
 | `周报_2026-11-29.md` | 2026-11-23 ~ 11-29 周报（含 Reqable 抓包实操截图） |
 | `周报图片/` | 周报中引用的截图 |
+| `灯塔阅读抓包分析.md` | 早期抓包笔记 |
 | `deltareading/操作手册.md` | 灯塔阅读抓包分析完整操作手册（从小白视角） |
 | `deltareading/deltareading_答题分析报告.md` | 技术分析报告：接口、字段、风险定级、修复建议 |
 | `deltareading/deltareading-answer-v3.user.js` | Tampermonkey 脚本（答案展示） |
