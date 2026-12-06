@@ -14,6 +14,7 @@
 | `deltareading/deltareading-answer-v3.user.js` | Tampermonkey 脚本（答案展示） |
 | `deltareading/mitm_capture.py` | mitmproxy 抓包落盘脚本 |
 | `deltareading/analyze_delta.py` | 流量分析工具 |
+| `how_to_use_ida/wp.md` | how_to_use_ida 逆向入门题 WP（IDA 十种操作逐段拆解，含全套截图） |
 
 ## 说明
 
